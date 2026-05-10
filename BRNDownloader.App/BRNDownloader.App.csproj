@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<UseWPF>true</UseWPF>
+		<Nullable>enable</Nullable>
+		<SupportedOSPlatform>windows</SupportedOSPlatform>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="ffmpeg.exe">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="ffplay.exe">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="ffprobe.exe">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="icon.ico">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="MaterialDesignThemes" Version="5.3.2" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\BRNDownloader.Modules.AudioProcessor\BRNDownloader.Modules.AudioProcessor.csproj" />
+		<ProjectReference Include="..\BRNDownloader.Modules.Downloader\BRNDownloader.Modules.Downloader.csproj" />
+		<ProjectReference Include="..\BRNDownloader.Modules.ImageProcessor\BRNDownloader.Modules.ImageProcessor.csproj" />
+		<ProjectReference Include="..\BRNDownloader.Modules.MediaTranscription\BRNDownloader.Modules.MediaTranscription.csproj" />
+		<ProjectReference Include="..\BRNDownloader.Modules.VideoProcessor\BRNDownloader.Modules.VideoProcessor.csproj" />
+	</ItemGroup>
+</Project>

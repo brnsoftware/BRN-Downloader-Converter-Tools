@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<UseWPF>true</UseWPF>
+		<SupportedOSPlatform>windows</SupportedOSPlatform>
+	</PropertyGroup>
+	<ItemGroup>
+	  <PackageReference Include="MaterialDesignThemes" Version="5.3.2" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\BRNDownloader.Core\BRNDownloader.Core.csproj" />
+	</ItemGroup>
+</Project>
